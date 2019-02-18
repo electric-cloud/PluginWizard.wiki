@@ -1,5 +1,3 @@
-# Getting Started
-
 1. Download or clone the PluginWizard repository.
 
     git clone https://github.com/electric-cloud/PluginWizard.git
