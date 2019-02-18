@@ -20,4 +20,4 @@ To add a plugin class to the preamble, add
 
 to the scripts/preamble file.
 
-Use [https://github.com/electric-cloud/PluginWizard/tree/master/dsl/procedures/groovyProcedureTemplate_ignore](groovyProcedureTemplate) as a boilerplate.
+Use [groovyProcedureTemplate](https://github.com/electric-cloud/PluginWizard/tree/master/dsl/procedures/groovyProcedureTemplate_ignore) as a boilerplate.
