@@ -1,5 +1,3 @@
-# Groovy Based Plugin with Third-Party Dependencies
-
 First of all, your plugin can contain procedures that use any shell and any combination of them.
 Common shells are:
 
