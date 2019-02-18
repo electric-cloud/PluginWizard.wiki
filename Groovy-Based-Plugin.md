@@ -5,7 +5,7 @@ Common shells are:
     * ec-perl
 
 For Groovy, library ElectricFlow is available by default (starting 8.2 version of ElectricFlow)
-See Groovy API Guide [http://docs.electric-cloud.com/eflow_doc/FlowIndex.html](Docs)
+See Groovy API Guide [Docs](http://docs.electric-cloud.com/eflow_doc/FlowIndex.html)
 
 # Code Snippets
 
@@ -54,7 +54,7 @@ Code to get the configuration parameters alongside with the credentials:
 
 # Storing Third-Party Dependencies
 
-We are using [http://docs.groovy-lang.org/latest/html/documentation/grape.html](Grape) dependency management. If the dependency is not found in the $COMMANDER_HOME/utils/langs, it would be loaded into this folder. To make plugin self-contained, dependencies can be stored in artifacts and retrieved into utils/langs folder during procedure execution.
+We are using [Grape](http://docs.groovy-lang.org/latest/html/documentation/grape.html) dependency management. If the dependency is not found in the $COMMANDER_HOME/utils/langs, it would be loaded into this folder. To make plugin self-contained, dependencies can be stored in artifacts and retrieved into utils/langs folder during procedure execution.
 
 ## Pack Dependencies into Plugin .jar
 
