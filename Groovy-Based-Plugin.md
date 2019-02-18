@@ -5,7 +5,7 @@ Common shells are:
     * ec-perl
 
 For Groovy, library ElectricFlow is available by default (starting 8.2 version of ElectricFlow)
-See Groovy API Guide [Docs](http://docs.electric-cloud.com/eflow_doc/FlowIndex.html)
+See [Groovy API Guide](http://docs.electric-cloud.com/eflow_doc/FlowIndex.html)
 
 # Code Snippets
 
