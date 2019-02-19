@@ -75,6 +75,8 @@ Your plugin procedure is now available for use!
 
 # Samples
 
+The plugins below were built with Plugin Wizard:
+
 1. https://github.com/electric-cloud/EC-Docker
 2. https://github.com/electric-cloud-community/EC-AWS-CloudFront
 3. https://github.com/electric-cloud-community/EC-Github
