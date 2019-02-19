@@ -72,3 +72,7 @@ Create another file named script.groovy with the following content:
 6. Import the plugin zip file into your ElectricFlow server and promote it.
 
 Your plugin procedure is now available for use!
+
+# Samples
+
+https://github.com/electric-cloud/EC-Docker
