@@ -16,8 +16,8 @@ Since EF 8.5 all forms should also have a tag `<formXmlCompliant>true</formXmlCo
 
 A field can be shown conditionally.
 
-        <dependsOn>anotherField</dependsOn>
-        <condition>${anotherField} != '' AND ${anotherField} == 'someValue'</condition>
+    <dependsOn>anotherField</dependsOn>
+    <condition>${anotherField} != '' AND ${anotherField} == 'someValue'</condition>
 
 ## Types
 
