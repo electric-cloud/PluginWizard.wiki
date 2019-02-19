@@ -76,3 +76,6 @@ Your plugin procedure is now available for use!
 # Samples
 
 https://github.com/electric-cloud/EC-Docker
+https://github.com/electric-cloud-community/EC-AWS-CloudFront
+https://github.com/electric-cloud-community/EC-Github
+https://github.com/electric-cloud-community/EC-Datical
