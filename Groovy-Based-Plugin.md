@@ -1,8 +1,8 @@
 First of all, your plugin can contain procedures that use any shell and any combination of them.
 Common shells are:
 
-    * ec-groovy
-    * ec-perl
+* ec-groovy
+* ec-perl
 
 For Groovy, library ElectricFlow is available by default (starting 8.2 version of ElectricFlow).
 See [Groovy API Guide](http://docs.electric-cloud.com/eflow_doc/FlowIndex.html).
