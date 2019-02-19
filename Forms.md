@@ -10,12 +10,21 @@ Each form element is described within `<formElement>` tag. For every field, ther
 * htmlDocumentation - description of the parameter, samples, usage, etc. **Can contain HTML tags**.
 * type - the type of the parameter. See description below.
 
+Since EF 8.5 all forms should also have a tag `<formXmlCompliant>true</formXmlCompliant>` to switch to React rendering in Flow UI.
+
+## Conditional Rendering
+
+A field can be shown conditionally.
+
+        <dependsOn>anotherField</dependsOn>
+        <condition>${anotherField} != '' AND ${anotherField} == 'someValue'</condition>
 
 ## Types
 
 ### entry
 
 Simple field. Cannot contain newlines.
+If it is a field for the configuration name, it should contain tag `<configuration>1</configuration>`.
 
 ### textarea
 
